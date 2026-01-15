@@ -1,2 +1,2 @@
 # Indicadore
-Indicador DDNM
+Indicadores DDNM
